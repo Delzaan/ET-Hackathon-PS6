@@ -1,0 +1,61 @@
+# taxonomy.yaml
+# ---------------------------------------------------------------------------
+# Shared "contract" file for the entire PS#6 pipeline.
+# Every downstream component (classifier rule-layer, dashboard highlighting,
+# chatbot verdicts) reads this same taxonomy so they never disagree on what
+# counts as a "risk signal". If you add/change a category, update it here
+# ONLY — every other module should reference this file, not hardcode phrases.
+# ---------------------------------------------------------------------------
+
+categories:
+
+  impersonation_claim:
+    description: "Caller falsely claims to be a police/CBI/ED/Customs/RBI official"
+    example_phrases:
+      - "this is officer from CBI cyber cell"
+      - "speaking from enforcement directorate"
+      - "your aadhaar is linked to a case"
+      - "i am calling from narcotics control bureau"
+      - "this is inspector from mumbai police cyber crime"
+
+  urgency_pressure:
+    description: "Artificial time pressure meant to stop the victim from pausing to verify"
+    example_phrases:
+      - "you must act within the next hour"
+      - "this is extremely time sensitive"
+      - "arrest warrant will be issued today"
+      - "we need your response immediately"
+      - "the case will be escalated if you delay"
+
+  isolation_instruction:
+    description: "Instructs the victim not to disconnect, consult family, or leave camera view"
+    example_phrases:
+      - "do not disconnect this call"
+      - "do not tell anyone about this call"
+      - "stay on video call until this is resolved"
+      - "do not inform your family members"
+      - "keep this conversation strictly confidential"
+
+  payment_demand:
+    description: "Requests money transfer, 'verification' payment, or asset disclosure"
+    example_phrases:
+      - "transfer the amount for verification"
+      - "your money will be kept in safe custody"
+      - "pay a refundable security deposit"
+      - "share your bank account details for clearance"
+      - "deposit the fine amount immediately"
+
+  secrecy_request:
+    description: "Requests confidentiality framed as part of an official investigation"
+    example_phrases:
+      - "this is a confidential investigation"
+      - "you are legally bound not to disclose this call"
+      - "sharing this information will affect the case"
+      - "this call is under section 144 restrictions"
+
+  video_call_coercion:
+    description: "Pressures victim into a video call to simulate legitimacy/surveillance"
+    example_phrases:
+      - "switch to video call for identity verification"
+      - "we need to see you on camera at all times"
+      - "join this skype call for the hearing"

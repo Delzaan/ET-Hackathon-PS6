@@ -1,0 +1,306 @@
+[
+  {
+    "id": "scam_001",
+    "transcript": "Hello, This is officer from cbi cyber cell.. You must act within the next hour. Stay on video call until this is resolved.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "isolation_instruction"
+    ]
+  },
+  {
+    "id": "scam_002",
+    "transcript": "Sir/Madam, Speaking from enforcement directorate. A parcel in your name was seized containing illegal items. This is extremely time sensitive. Your money will be kept in safe custody.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "scam_003",
+    "transcript": "This is officer from cbi cyber cell. This is a confidential investigation. Join this skype call for the hearing.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "secrecy_request",
+      "video_call_coercion"
+    ]
+  },
+  {
+    "id": "scam_004",
+    "transcript": "This call is regarding a case registered against you. I am calling from narcotics control bureau. Do not disconnect this call. Transfer the amount for verification.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "isolation_instruction",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "scam_005",
+    "transcript": "This is officer from cbi cyber cell. Your bank account is under scrutiny for money laundering. This is extremely time sensitive. You are legally bound not to disclose this call.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "secrecy_request"
+    ]
+  },
+  {
+    "id": "scam_006",
+    "transcript": "Join this skype call for the hearing. This is inspector from mumbai police cyber crime. Transfer the amount for verification. The case will be escalated if you delay.",
+    "label": "scam",
+    "categories_present": [
+      "video_call_coercion",
+      "impersonation_claim",
+      "payment_demand",
+      "urgency_pressure"
+    ]
+  },
+  {
+    "id": "scam_007",
+    "transcript": "Good afternoon, Speaking from enforcement directorate. We have detected suspicious activity linked to your Aadhaar. Keep this conversation strictly confidential. Share your bank account details for clearance.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "isolation_instruction",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "scam_008",
+    "transcript": "Hello, Speaking from enforcement directorate.. We need your response immediately. Keep this conversation strictly confidential.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "isolation_instruction"
+    ]
+  },
+  {
+    "id": "scam_009",
+    "transcript": "Sir/Madam, Your aadhaar is linked to a case. A parcel in your name was seized containing illegal items. You must act within the next hour. Your money will be kept in safe custody.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "scam_010",
+    "transcript": "I am calling from narcotics control bureau. Sharing this information will affect the case. We need to see you on camera at all times.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "secrecy_request",
+      "video_call_coercion"
+    ]
+  },
+  {
+    "id": "scam_011",
+    "transcript": "This call is regarding a case registered against you. Speaking from enforcement directorate. Do not tell anyone about this call. Pay a refundable security deposit.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "isolation_instruction",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "scam_012",
+    "transcript": "This is officer from cbi cyber cell. Your bank account is under scrutiny for money laundering. You must act within the next hour. This call is under section 144 restrictions.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "secrecy_request"
+    ]
+  },
+  {
+    "id": "scam_013",
+    "transcript": "Switch to video call for identity verification. Your aadhaar is linked to a case. Pay a refundable security deposit. The case will be escalated if you delay.",
+    "label": "scam",
+    "categories_present": [
+      "video_call_coercion",
+      "impersonation_claim",
+      "payment_demand",
+      "urgency_pressure"
+    ]
+  },
+  {
+    "id": "scam_014",
+    "transcript": "Good afternoon, Your aadhaar is linked to a case. We have detected suspicious activity linked to your Aadhaar. Do not disconnect this call. Share your bank account details for clearance.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "isolation_instruction",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "scam_015",
+    "transcript": "Hello, This is inspector from mumbai police cyber crime.. You must act within the next hour. Do not inform your family members.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "isolation_instruction"
+    ]
+  },
+  {
+    "id": "scam_016",
+    "transcript": "Sir/Madam, This is officer from cbi cyber cell. A parcel in your name was seized containing illegal items. The case will be escalated if you delay. Pay a refundable security deposit.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "scam_017",
+    "transcript": "This is inspector from mumbai police cyber crime. Sharing this information will affect the case. Join this skype call for the hearing.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "secrecy_request",
+      "video_call_coercion"
+    ]
+  },
+  {
+    "id": "scam_018",
+    "transcript": "This call is regarding a case registered against you. Speaking from enforcement directorate. Do not disconnect this call. Transfer the amount for verification.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "isolation_instruction",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "scam_019",
+    "transcript": "Speaking from enforcement directorate. Your bank account is under scrutiny for money laundering. Arrest warrant will be issued today. This is a confidential investigation.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "secrecy_request"
+    ]
+  },
+  {
+    "id": "scam_020",
+    "transcript": "Switch to video call for identity verification. This is officer from cbi cyber cell. Share your bank account details for clearance. Arrest warrant will be issued today.",
+    "label": "scam",
+    "categories_present": [
+      "video_call_coercion",
+      "impersonation_claim",
+      "payment_demand",
+      "urgency_pressure"
+    ]
+  },
+  {
+    "id": "scam_021",
+    "transcript": "Good afternoon, I am calling from narcotics control bureau. We have detected suspicious activity linked to your Aadhaar. Stay on video call until this is resolved. Your money will be kept in safe custody.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "isolation_instruction",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "scam_022",
+    "transcript": "Hello, Your aadhaar is linked to a case.. Arrest warrant will be issued today. Do not tell anyone about this call.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "isolation_instruction"
+    ]
+  },
+  {
+    "id": "scam_023",
+    "transcript": "Sir/Madam, Your aadhaar is linked to a case. A parcel in your name was seized containing illegal items. You must act within the next hour. Deposit the fine amount immediately.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "scam_024",
+    "transcript": "Speaking from enforcement directorate. You are legally bound not to disclose this call. Switch to video call for identity verification.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "secrecy_request",
+      "video_call_coercion"
+    ]
+  },
+  {
+    "id": "scam_025",
+    "transcript": "This call is regarding a case registered against you. I am calling from narcotics control bureau. Do not inform your family members. Pay a refundable security deposit.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "isolation_instruction",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "scam_026",
+    "transcript": "This is inspector from mumbai police cyber crime. Your bank account is under scrutiny for money laundering. This is extremely time sensitive. Sharing this information will affect the case.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "secrecy_request"
+    ]
+  },
+  {
+    "id": "scam_027",
+    "transcript": "Switch to video call for identity verification. Speaking from enforcement directorate. Transfer the amount for verification. Arrest warrant will be issued today.",
+    "label": "scam",
+    "categories_present": [
+      "video_call_coercion",
+      "impersonation_claim",
+      "payment_demand",
+      "urgency_pressure"
+    ]
+  },
+  {
+    "id": "scam_028",
+    "transcript": "Good afternoon, I am calling from narcotics control bureau. We have detected suspicious activity linked to your Aadhaar. Stay on video call until this is resolved. Transfer the amount for verification.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "isolation_instruction",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "scam_029",
+    "transcript": "Hello, Speaking from enforcement directorate.. The case will be escalated if you delay. Stay on video call until this is resolved.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "isolation_instruction"
+    ]
+  },
+  {
+    "id": "scam_030",
+    "transcript": "Sir/Madam, Speaking from enforcement directorate. A parcel in your name was seized containing illegal items. We need your response immediately. Share your bank account details for clearance.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "payment_demand"
+    ]
+  }
+]

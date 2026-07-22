@@ -1,0 +1,207 @@
+<!--
+live_capture.html
+---------------------------------------------------------------------------
+Section 3, SECONDARY path: a standalone, zero-backend-setup page using the
+browser's built-in Web Speech API to capture live speech and stream it to
+the /classify endpoint incrementally — this is what produces the "watch
+the risk score climb in real time as the call plays" visual for the
+recording.
+
+WHY THIS EXISTS ALONGSIDE transcribe_audio.py:
+transcribe_audio.py is the RELIABLE path (pre-transcribe, then classify —
+good for accuracy). This file is the VISUAL path — during recording, play
+your re-enacted scam call audio near your laptop mic (or through a second
+device's speaker) with this page open, and it captures + classifies in
+real time, live within the browser. If it misfires on a take, just
+re-record — no live audience risk, per the recorded-demo constraint.
+
+REQUIREMENTS:
+- Chrome/Edge (Web Speech API support varies by browser; not supported in
+  Firefox as of this writing — use Chrome for recording).
+- The Section 2 FastAPI server running on localhost:8000.
+- No npm/build step — this is a single static HTML file, open it directly
+  in the browser or serve it with any static file server.
+---------------------------------------------------------------------------
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>PS6 — Live Scam Call Detector</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; }
+  #transcript { border: 1px solid #ccc; border-radius: 8px; padding: 16px; min-height: 120px; white-space: pre-wrap; }
+  mark { padding: 2px 4px; border-radius: 3px; }
+  #gauge-wrap { margin: 20px 0; }
+  #gauge-bar { height: 24px; border-radius: 12px; background: #eee; overflow: hidden; }
+  #gauge-fill { height: 100%; width: 0%; transition: width 0.4s ease, background-color 0.4s ease; }
+  #verdict { font-weight: bold; margin-top: 8px; }
+  button { padding: 10px 20px; font-size: 15px; cursor: pointer; }
+  #status { color: #666; font-size: 13px; margin-top: 8px; }
+</style>
+</head>
+<body>
+
+<h2>PS6 — Live Scam Call Detector</h2>
+<p>Click "Start Listening", then play the re-enacted scam call audio near your mic.</p>
+
+<button id="start-btn">Start Listening</button>
+<button id="stop-btn" disabled>Stop</button>
+<div id="status"></div>
+
+<h3>Live Transcript</h3>
+<div id="transcript"></div>
+
+<div id="gauge-wrap">
+  <h3>Risk Score</h3>
+  <div id="gauge-bar"><div id="gauge-fill"></div></div>
+  <div id="verdict">—</div>
+</div>
+
+<script>
+// ---------------------------------------------------------------------
+// CONFIG
+// ---------------------------------------------------------------------
+const CLASSIFY_URL = "http://localhost:8000/classify";
+
+// Only re-classify every N milliseconds, not on every single speech
+// recognition event — the API call is the slow part, and firing it on
+// every partial word would flood the backend and make the score jitter
+// distractingly during the recording.
+const CLASSIFY_DEBOUNCE_MS = 1500;
+
+// ---------------------------------------------------------------------
+// SPEECH RECOGNITION SETUP
+// ---------------------------------------------------------------------
+const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+if (!SpeechRecognition) {
+  document.getElementById("status").textContent =
+    "Web Speech API not supported in this browser. Use Chrome/Edge, or use transcribe_audio.py instead.";
+}
+
+const recognition = SpeechRecognition ? new SpeechRecognition() : null;
+if (recognition) {
+  recognition.continuous = true;      // keep listening across pauses in speech
+  recognition.interimResults = true;  // show partial results as they're recognized
+  recognition.lang = "en-IN";         // closest built-in option for Indian English/Hinglish
+}
+
+let fullTranscript = "";
+let classifyTimer = null;
+
+const transcriptEl = document.getElementById("transcript");
+const gaugeFill = document.getElementById("gauge-fill");
+const verdictEl = document.getElementById("verdict");
+const statusEl = document.getElementById("status");
+const startBtn = document.getElementById("start-btn");
+const stopBtn = document.getElementById("stop-btn");
+
+function scoreToColor(score) {
+  // Simple green -> amber -> red gradient so the visual reads instantly
+  // on camera without needing to read the number.
+  if (score < 34) return "#4caf50";
+  if (score < 67) return "#ff9800";
+  return "#e53935";
+}
+
+async function classifyCurrentTranscript() {
+  if (!fullTranscript.trim()) return;
+  try {
+    const res = await fetch(CLASSIFY_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ transcript: fullTranscript }),
+    });
+    if (!res.ok) throw new Error(`API returned ${res.status}`);
+    const data = await res.json();
+
+    // Update the gauge
+    gaugeFill.style.width = data.risk_score + "%";
+    gaugeFill.style.backgroundColor = scoreToColor(data.risk_score);
+    verdictEl.textContent = `${data.verdict.toUpperCase()} — risk score ${data.risk_score}/100`;
+
+    // Re-render the transcript with highlighted trigger spans, using the
+    // exact character offsets rules.py computed — this is the
+    // explainability visual carried over from the dashboard design.
+    renderHighlightedTranscript(fullTranscript, data.trigger_spans);
+    statusEl.textContent = "";
+  } catch (err) {
+    statusEl.textContent = `Classify error: ${err.message} (is the FastAPI server running on :8000?)`;
+  }
+}
+
+function renderHighlightedTranscript(text, spans) {
+  if (!spans || spans.length === 0) {
+    transcriptEl.textContent = text;
+    return;
+  }
+  // Sort spans so we can walk through the text once, left to right,
+  // inserting <mark> tags around each triggered region.
+  const sorted = [...spans].sort((a, b) => a.start - b.start);
+  let html = "";
+  let cursor = 0;
+  for (const span of sorted) {
+    if (span.start < cursor) continue; // skip overlapping spans, keep it simple
+    html += escapeHtml(text.slice(cursor, span.start));
+    html += `<mark title="${span.category}" style="background:#ffd54f">`;
+    html += escapeHtml(text.slice(span.start, span.end));
+    html += "</mark>";
+    cursor = span.end;
+  }
+  html += escapeHtml(text.slice(cursor));
+  transcriptEl.innerHTML = html;
+}
+
+function escapeHtml(str) {
+  const div = document.createElement("div");
+  div.textContent = str;
+  return div.innerHTML;
+}
+
+if (recognition) {
+  recognition.onresult = (event) => {
+    // Rebuild the full transcript from all results each time — simpler
+    // and less error-prone than trying to append only "new" pieces,
+    // given how the Web Speech API revises interim results.
+    let combined = "";
+    for (let i = 0; i < event.results.length; i++) {
+      combined += event.results[i][0].transcript + " ";
+    }
+    fullTranscript = combined.trim();
+    transcriptEl.textContent = fullTranscript; // show raw text immediately
+
+    // Debounce the actual classify call so we're not hitting the API on
+    // every recognized syllable.
+    clearTimeout(classifyTimer);
+    classifyTimer = setTimeout(classifyCurrentTranscript, CLASSIFY_DEBOUNCE_MS);
+  };
+
+  recognition.onerror = (event) => {
+    statusEl.textContent = `Speech recognition error: ${event.error}`;
+  };
+}
+
+startBtn.addEventListener("click", () => {
+  if (!recognition) return;
+  fullTranscript = "";
+  transcriptEl.textContent = "";
+  gaugeFill.style.width = "0%";
+  verdictEl.textContent = "—";
+  recognition.start();
+  startBtn.disabled = true;
+  stopBtn.disabled = false;
+  statusEl.textContent = "Listening...";
+});
+
+stopBtn.addEventListener("click", () => {
+  if (!recognition) return;
+  recognition.stop();
+  startBtn.disabled = false;
+  stopBtn.disabled = true;
+  statusEl.textContent = "Stopped.";
+});
+</script>
+
+</body>
+</html>

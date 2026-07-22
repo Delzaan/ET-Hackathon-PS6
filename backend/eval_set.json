@@ -1,0 +1,334 @@
+[
+  {
+    "id": "scam_028",
+    "transcript": "Good afternoon, I am calling from narcotics control bureau. We have detected suspicious activity linked to your Aadhaar. Stay on video call until this is resolved. Transfer the amount for verification.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "isolation_instruction",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "scam_002",
+    "transcript": "Sir/Madam, Speaking from enforcement directorate. A parcel in your name was seized containing illegal items. This is extremely time sensitive. Your money will be kept in safe custody.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "legit_011",
+    "transcript": "Good morning, this is a courtesy call from ICICI Bank regarding your recent credit card application. Your application has been approved and the card will be dispatched within 7 working days.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "scam_013",
+    "transcript": "Switch to video call for identity verification. Your aadhaar is linked to a case. Pay a refundable security deposit. The case will be escalated if you delay.",
+    "label": "scam",
+    "categories_present": [
+      "video_call_coercion",
+      "impersonation_claim",
+      "payment_demand",
+      "urgency_pressure"
+    ]
+  },
+  {
+    "id": "scam_006",
+    "transcript": "Join this skype call for the hearing. This is inspector from mumbai police cyber crime. Transfer the amount for verification. The case will be escalated if you delay.",
+    "label": "scam",
+    "categories_present": [
+      "video_call_coercion",
+      "impersonation_claim",
+      "payment_demand",
+      "urgency_pressure"
+    ]
+  },
+  {
+    "id": "scam_003",
+    "transcript": "This is officer from cbi cyber cell. This is a confidential investigation. Join this skype call for the hearing.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "secrecy_request",
+      "video_call_coercion"
+    ]
+  },
+  {
+    "id": "scam_029",
+    "transcript": "Hello, Speaking from enforcement directorate.. The case will be escalated if you delay. Stay on video call until this is resolved.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "isolation_instruction"
+    ]
+  },
+  {
+    "id": "legit_010",
+    "transcript": "Hi, this is Rakesh calling from Amazon delivery. Your package is out for delivery today between 2 and 5 PM. Please make sure someone is available at the address to receive it.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_012",
+    "transcript": "This is calling from Airtel customer support regarding your recent complaint about network issues in your area. Our technical team has resolved the tower issue and service should be normal now.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_005",
+    "transcript": "Hello, I'm calling from the electricity board regarding your bill payment. Your last payment was received successfully, and your next bill will be generated on the 15th of this month.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_013",
+    "transcript": "Hello, I'm calling from the electricity board regarding your bill payment. Your last payment was received successfully, and your next bill will be generated on the 15th of this month.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "scam_005",
+    "transcript": "This is officer from cbi cyber cell. Your bank account is under scrutiny for money laundering. This is extremely time sensitive. You are legally bound not to disclose this call.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "secrecy_request"
+    ]
+  },
+  {
+    "id": "legit_002",
+    "transcript": "Hi, this is Rakesh calling from Amazon delivery. Your package is out for delivery today between 2 and 5 PM. Please make sure someone is available at the address to receive it.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "scam_009",
+    "transcript": "Sir/Madam, Your aadhaar is linked to a case. A parcel in your name was seized containing illegal items. You must act within the next hour. Your money will be kept in safe custody.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "scam_025",
+    "transcript": "This call is regarding a case registered against you. I am calling from narcotics control bureau. Do not inform your family members. Pay a refundable security deposit.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "isolation_instruction",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "scam_001",
+    "transcript": "Hello, This is officer from cbi cyber cell.. You must act within the next hour. Stay on video call until this is resolved.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "isolation_instruction"
+    ]
+  },
+  {
+    "id": "legit_007",
+    "transcript": "Good afternoon, this is calling from your child's school regarding the upcoming parent-teacher meeting scheduled for next Saturday at 10 AM.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_014",
+    "transcript": "Hi, this is from Zomato regarding your order. Your delivery partner is 5 minutes away. Please keep the exact amount ready if paying cash on delivery.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "scam_030",
+    "transcript": "Sir/Madam, Speaking from enforcement directorate. A parcel in your name was seized containing illegal items. We need your response immediately. Share your bank account details for clearance.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "legit_009",
+    "transcript": "Hello, this is Priya from HDFC Bank customer service. I'm calling to confirm your KYC update request that you submitted at the branch last week. Can you confirm your registered mobile number for verification?",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "scam_004",
+    "transcript": "This call is regarding a case registered against you. I am calling from narcotics control bureau. Do not disconnect this call. Transfer the amount for verification.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "isolation_instruction",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "legit_003",
+    "transcript": "Good morning, this is a courtesy call from ICICI Bank regarding your recent credit card application. Your application has been approved and the card will be dispatched within 7 working days.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "scam_014",
+    "transcript": "Good afternoon, Your aadhaar is linked to a case. We have detected suspicious activity linked to your Aadhaar. Do not disconnect this call. Share your bank account details for clearance.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "isolation_instruction",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "scam_024",
+    "transcript": "Speaking from enforcement directorate. You are legally bound not to disclose this call. Switch to video call for identity verification.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "secrecy_request",
+      "video_call_coercion"
+    ]
+  },
+  {
+    "id": "legit_016",
+    "transcript": "This is a reminder call from Apollo Pharmacy that your monthly medicine subscription is ready for pickup at the store.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "scam_017",
+    "transcript": "This is inspector from mumbai police cyber crime. Sharing this information will affect the case. Join this skype call for the hearing.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "secrecy_request",
+      "video_call_coercion"
+    ]
+  },
+  {
+    "id": "legit_001",
+    "transcript": "Hello, this is Priya from HDFC Bank customer service. I'm calling to confirm your KYC update request that you submitted at the branch last week. Can you confirm your registered mobile number for verification?",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "scam_016",
+    "transcript": "Sir/Madam, This is officer from cbi cyber cell. A parcel in your name was seized containing illegal items. The case will be escalated if you delay. Pay a refundable security deposit.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "legit_004",
+    "transcript": "This is calling from Airtel customer support regarding your recent complaint about network issues in your area. Our technical team has resolved the tower issue and service should be normal now.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "scam_022",
+    "transcript": "Hello, Your aadhaar is linked to a case.. Arrest warrant will be issued today. Do not tell anyone about this call.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "isolation_instruction"
+    ]
+  },
+  {
+    "id": "legit_017",
+    "transcript": "Hello, this is Priya from HDFC Bank customer service. I'm calling to confirm your KYC update request that you submitted at the branch last week. Can you confirm your registered mobile number for verification?",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "scam_026",
+    "transcript": "This is inspector from mumbai police cyber crime. Your bank account is under scrutiny for money laundering. This is extremely time sensitive. Sharing this information will affect the case.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "secrecy_request"
+    ]
+  },
+  {
+    "id": "scam_008",
+    "transcript": "Hello, Speaking from enforcement directorate.. We need your response immediately. Keep this conversation strictly confidential.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "isolation_instruction"
+    ]
+  },
+  {
+    "id": "scam_018",
+    "transcript": "This call is regarding a case registered against you. Speaking from enforcement directorate. Do not disconnect this call. Transfer the amount for verification.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "isolation_instruction",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "scam_012",
+    "transcript": "This is officer from cbi cyber cell. Your bank account is under scrutiny for money laundering. You must act within the next hour. This call is under section 144 restrictions.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "secrecy_request"
+    ]
+  },
+  {
+    "id": "scam_010",
+    "transcript": "I am calling from narcotics control bureau. Sharing this information will affect the case. We need to see you on camera at all times.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "secrecy_request",
+      "video_call_coercion"
+    ]
+  },
+  {
+    "id": "scam_019",
+    "transcript": "Speaking from enforcement directorate. Your bank account is under scrutiny for money laundering. Arrest warrant will be issued today. This is a confidential investigation.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "secrecy_request"
+    ]
+  },
+  {
+    "id": "legit_006",
+    "transcript": "Hi, this is from Zomato regarding your order. Your delivery partner is 5 minutes away. Please keep the exact amount ready if paying cash on delivery.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "scam_021",
+    "transcript": "Good afternoon, I am calling from narcotics control bureau. We have detected suspicious activity linked to your Aadhaar. Stay on video call until this is resolved. Your money will be kept in safe custody.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "isolation_instruction",
+      "payment_demand"
+    ]
+  }
+]

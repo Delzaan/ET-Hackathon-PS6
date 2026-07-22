@@ -1,0 +1,110 @@
+[
+  {
+    "id": "legit_001",
+    "transcript": "Hello, this is Priya from HDFC Bank customer service. I'm calling to confirm your KYC update request that you submitted at the branch last week. Can you confirm your registered mobile number for verification?",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_002",
+    "transcript": "Hi, this is Rakesh calling from Amazon delivery. Your package is out for delivery today between 2 and 5 PM. Please make sure someone is available at the address to receive it.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_003",
+    "transcript": "Good morning, this is a courtesy call from ICICI Bank regarding your recent credit card application. Your application has been approved and the card will be dispatched within 7 working days.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_004",
+    "transcript": "This is calling from Airtel customer support regarding your recent complaint about network issues in your area. Our technical team has resolved the tower issue and service should be normal now.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_005",
+    "transcript": "Hello, I'm calling from the electricity board regarding your bill payment. Your last payment was received successfully, and your next bill will be generated on the 15th of this month.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_006",
+    "transcript": "Hi, this is from Zomato regarding your order. Your delivery partner is 5 minutes away. Please keep the exact amount ready if paying cash on delivery.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_007",
+    "transcript": "Good afternoon, this is calling from your child's school regarding the upcoming parent-teacher meeting scheduled for next Saturday at 10 AM.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_008",
+    "transcript": "This is a reminder call from Apollo Pharmacy that your monthly medicine subscription is ready for pickup at the store.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_009",
+    "transcript": "Hello, this is Priya from HDFC Bank customer service. I'm calling to confirm your KYC update request that you submitted at the branch last week. Can you confirm your registered mobile number for verification?",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_010",
+    "transcript": "Hi, this is Rakesh calling from Amazon delivery. Your package is out for delivery today between 2 and 5 PM. Please make sure someone is available at the address to receive it.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_011",
+    "transcript": "Good morning, this is a courtesy call from ICICI Bank regarding your recent credit card application. Your application has been approved and the card will be dispatched within 7 working days.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_012",
+    "transcript": "This is calling from Airtel customer support regarding your recent complaint about network issues in your area. Our technical team has resolved the tower issue and service should be normal now.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_013",
+    "transcript": "Hello, I'm calling from the electricity board regarding your bill payment. Your last payment was received successfully, and your next bill will be generated on the 15th of this month.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_014",
+    "transcript": "Hi, this is from Zomato regarding your order. Your delivery partner is 5 minutes away. Please keep the exact amount ready if paying cash on delivery.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_015",
+    "transcript": "Good afternoon, this is calling from your child's school regarding the upcoming parent-teacher meeting scheduled for next Saturday at 10 AM.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_016",
+    "transcript": "This is a reminder call from Apollo Pharmacy that your monthly medicine subscription is ready for pickup at the store.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_017",
+    "transcript": "Hello, this is Priya from HDFC Bank customer service. I'm calling to confirm your KYC update request that you submitted at the branch last week. Can you confirm your registered mobile number for verification?",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "legit_018",
+    "transcript": "Hi, this is Rakesh calling from Amazon delivery. Your package is out for delivery today between 2 and 5 PM. Please make sure someone is available at the address to receive it.",
+    "label": "legit",
+    "categories_present": []
+  }
+]

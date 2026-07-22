@@ -1,0 +1,82 @@
+[
+  {
+    "id": "legit_015",
+    "transcript": "Good afternoon, this is calling from your child's school regarding the upcoming parent-teacher meeting scheduled for next Saturday at 10 AM.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "scam_015",
+    "transcript": "Hello, This is inspector from mumbai police cyber crime.. You must act within the next hour. Do not inform your family members.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "isolation_instruction"
+    ]
+  },
+  {
+    "id": "scam_011",
+    "transcript": "This call is regarding a case registered against you. Speaking from enforcement directorate. Do not tell anyone about this call. Pay a refundable security deposit.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "isolation_instruction",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "scam_007",
+    "transcript": "Good afternoon, Speaking from enforcement directorate. We have detected suspicious activity linked to your Aadhaar. Keep this conversation strictly confidential. Share your bank account details for clearance.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "isolation_instruction",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "scam_027",
+    "transcript": "Switch to video call for identity verification. Speaking from enforcement directorate. Transfer the amount for verification. Arrest warrant will be issued today.",
+    "label": "scam",
+    "categories_present": [
+      "video_call_coercion",
+      "impersonation_claim",
+      "payment_demand",
+      "urgency_pressure"
+    ]
+  },
+  {
+    "id": "legit_008",
+    "transcript": "This is a reminder call from Apollo Pharmacy that your monthly medicine subscription is ready for pickup at the store.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "scam_023",
+    "transcript": "Sir/Madam, Your aadhaar is linked to a case. A parcel in your name was seized containing illegal items. You must act within the next hour. Deposit the fine amount immediately.",
+    "label": "scam",
+    "categories_present": [
+      "impersonation_claim",
+      "urgency_pressure",
+      "payment_demand"
+    ]
+  },
+  {
+    "id": "legit_018",
+    "transcript": "Hi, this is Rakesh calling from Amazon delivery. Your package is out for delivery today between 2 and 5 PM. Please make sure someone is available at the address to receive it.",
+    "label": "legit",
+    "categories_present": []
+  },
+  {
+    "id": "scam_020",
+    "transcript": "Switch to video call for identity verification. This is officer from cbi cyber cell. Share your bank account details for clearance. Arrest warrant will be issued today.",
+    "label": "scam",
+    "categories_present": [
+      "video_call_coercion",
+      "impersonation_claim",
+      "payment_demand",
+      "urgency_pressure"
+    ]
+  }
+]
